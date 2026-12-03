@@ -11,7 +11,7 @@
 
 <p>
   Nos últimos meses venho dedicando tempo à pesquisa de segurança,
-  identificação e reporte responsável de vulnerabilidades em programas
+  identificação e reporte de possíveis vulnerabilidades em programas
   públicos e privados — de aplicações web e APIs a smart contracts DeFi,
   além de contribuições em projetos open source (de OpenSSL, Protocol Buffers,
   libpcap e libavif ao kernel Linux) e participação em CTFs e VDPs.
@@ -38,69 +38,310 @@
 
 ---
 
-<h2>Números registrados</h2>
+<h2>📊 Números registrados</h2>
 
 <div class="stats">
+
   <div class="stat">
-    <span class="num">7</span>
-    <span class="lbl">Vulnerabilidades reportadas</span>
+    <span class="num">12</span>
+    <span class="lbl">Vulnerabilidades reportadas no Bugcrowd</span>
   </div>
+
   <div class="stat">
-    <span class="num">70%</span>
-    <span class="lbl">Accuracy</span>
+    <span class="num">0%</span>
+    <span class="lbl">Accuracy atual no Bugcrowd</span>
   </div>
+
+  <div class="stat">
+    <span class="num">23.1</span>
+    <span class="lbl">Signal Bugcrowd</span>
+  </div>
+
   <div class="stat">
     <span class="num">1</span>
-    <span class="lbl">Validada e resolvida</span>
+    <span class="lbl">Validada e resolvida no Gogo VDP</span>
   </div>
+
   <div class="stat">
     <span class="num">5</span>
-    <span class="lbl">Badges / achievements</span>
+    <span class="lbl">Badges / achievements registrados</span>
   </div>
+
 </div>
+
+<p>
+  <strong>Bugcrowd:</strong> 0 pontos all-time · Rank N/A ·
+  Percentil P5: 90th.
+</p>
 
 ---
 
-<h2>Plataformas</h2>
+<h2>📍 Plataformas</h2>
 
 <div class="cards">
 
   <div class="card">
-    <h3>📍 Bugcrowd</h3>
-    <p class="handle">@sucloudflare0x00</p>
-    <ul>
-      <li>7 vulnerabilidades reportadas</li>
-      <li>70% de accuracy</li>
-      <li>Submission Shogun — Level 2</li>
+
+  <h3>📍 Bugcrowd</h3>
+
+  <p class="handle">@sucloudflare0x00</p>
+
+  <ul>
+      <li>12 vulnerabilidades reportadas</li>
+      <li>0% de accuracy atual</li>
+      <li>Signal: 23.1</li>
+      <li>All-time points: 0</li>
+      <li>Current rank: N/A</li>
+      <li>Percentil P5: 90th</li>
+      <li>Submission Shogun — Level 3</li>
       <li>Bounty Bee — Level 2</li>
       <li>Foco em Web Application e API Testing</li>
     </ul>
-    <div class="links">
-      <a href="https://bugcrowd.com/" target="_blank" rel="noopener noreferrer">
+
+   <h4>Próximos níveis</h4>
+
+  <ul>
+      <li>
+        Submission Shogun Level 4:
+        12 de 25 submissions
+      </li>
+      <li>
+        Bounty Bee Level 3:
+        9 de 10 engagements
+      </li>
+    </ul>
+<div class="links">
+      <a href="https://bugcrowd.com/h/sucloudflare0x00/achievements"
+         target="_blank" rel="noopener noreferrer">
+        Achievements Bugcrowd
+      </a>
+      <a href="https://bugcrowd.com/"
+         target="_blank" rel="noopener noreferrer">
         Perfil Bugcrowd
       </a>
     </div>
+
   </div>
 
   <div class="card">
-    <h3>📍 HackerOne</h3>
-    <p class="handle">@sucloudflare0x00</p>
-    <ul>
+
+   <h3>📍 HackerOne</h3>
+
+  <p class="handle">@sucloudflare0x00</p>
+
+   <ul>
       <li>Vulnerabilidade registrada como validada e resolvida no Gogo VDP</li>
-      <li>Report #3858295 — registro de pesquisa de segurança em análise, sem divulgação de detalhes confidenciais</li>
+      <li>Report #3858295 — registro de pesquisa de segurança, sem divulgação de detalhes confidenciais</li>
       <li>Badge: Insecticide</li>
       <li>Badge: TrailBlazer</li>
       <li>Badge: Good Samaritan</li>
       <li>Atuação em pesquisa de vulnerabilidades</li>
     </ul>
-    <div class="links">
-      <a href="https://hackerone.com/sucloudflare0x00" target="_blank" rel="noopener noreferrer">
+
+   <div class="links">
+      <a href="https://hackerone.com/sucloudflare0x00"
+         target="_blank" rel="noopener noreferrer">
         Perfil HackerOne
       </a>
     </div>
+
   </div>
 
 </div>
+
+---
+
+<h2>📈 Bugcrowd — Performance Stats</h2>
+
+<p>
+  Estatísticas de desempenho apresentadas pelo perfil Bugcrowd,
+  referentes aos registros disponíveis no painel.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Indicador</th>
+      <th>Resultado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Vulnerabilities</td>
+      <td><strong>12</strong></td>
+    </tr>
+    <tr>
+      <td>Accuracy</td>
+      <td><strong>0%</strong></td>
+    </tr>
+    <tr>
+      <td>All-time points</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Current rank</td>
+      <td>N/A</td>
+    </tr>
+    <tr>
+      <td>Signal</td>
+      <td><strong>23.1</strong></td>
+    </tr>
+    <tr>
+      <td>P5 Priority Percentile</td>
+      <td><strong>90th</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Priority Percentiles</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Priority</th>
+      <th>Percentile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>P1</td><td>0th</td></tr>
+    <tr><td>P2</td><td>0th</td></tr>
+    <tr><td>P3</td><td>0th</td></tr>
+    <tr><td>P4</td><td>0th</td></tr>
+    <tr><td>P5</td><td><strong>90th</strong></td></tr>
+  </tbody>
+</table>
+
+<h3>Submission Type and Severity</h3>
+
+<p>
+  Distribuição das submissões por categoria VRT conforme
+  os dados apresentados no painel Bugcrowd.
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>VRT Category</th>
+      <th>Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Server Security Misconfiguration</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>Cloud Security</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Broken Access Control (BAC)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Sensitive Data Exposure</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Broken Authentication and Session Management</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Zero Knowledge Security Misconfiguration</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Cross-Site Request Forgery (CSRF)</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td><strong>Total</strong></td>
+      <td><strong>12</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Target Type</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Target Type</th>
+      <th>Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Web App</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>API Testing</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>
+  <sub>
+    Os tipos de alvo acima reproduzem os números exibidos no painel;
+    não representam necessariamente todas as 12 submissões.
+  </sub>
+</p>
+
+---
+
+<h2>🏆 Achievements</h2>
+
+<h3>Bugcrowd — Achieved</h3>
+
+<ul>
+  <li>
+    <strong>Submission Shogun Level 3</strong>
+    <br />
+    <a href="https://bugcrowd.com/h/assets/level-3-Hp_Hp4nD.svg">
+      Visualizar achievement
+    </a>
+  </li>
+
+  <li>
+    <strong>Bounty Bee Level 2</strong>
+    <br />
+    <a href="https://bugcrowd.com/h/assets/level-2-DkMvDOy-.svg">
+      Visualizar achievement
+    </a>
+  </li>
+</ul>
+
+<h3>Próximos achievements</h3>
+
+<ul>
+  <li>
+    <strong>Submission Shogun Level 4</strong>
+    <br />
+    Progresso: 12 de 25 submissions.
+    <br />
+    <a href="https://bugcrowd.com/h/assets/level-4-gYi_sBZn.svg">
+      Visualizar nível
+    </a>
+  </li>
+
+  <li>
+    <strong>Bounty Bee Level 3</strong>
+    <br />
+    Progresso: 9 de 10 engagements.
+    <br />
+    <a href="https://bugcrowd.com/h/assets/level-3-BL7HpNR_.svg">
+      Visualizar nível
+    </a>
+  </li>
+</ul>
+
+<p>
+  <a href="https://bugcrowd.com/h/sucloudflare0x00/achievements">
+    Ver todos os achievements
+  </a>
+</p>
 
 ---
 
@@ -119,9 +360,11 @@
       <td>30/10/2026</td>
       <td><strong>TP-Link Systems Inc.</strong></td>
       <td>
-        Carta de agradecimento do <em>Product Security Team</em> pela divulgação responsável
-        de feedback de segurança sobre um de seus produtos e serviços, destacando a
-        diligência, o compromisso ético e a proatividade na comunicação do problema.
+        Carta de agradecimento do <em>Product Security Team</em>
+        pela divulgação responsável de feedback de segurança
+        sobre um de seus produtos e serviços, destacando a
+        diligência, o compromisso ético e a proatividade
+        na comunicação do problema.
       </td>
     </tr>
   </tbody>
@@ -132,7 +375,10 @@
        alt="Carta de agradecimento da TP-Link Systems Inc. pela divulgação responsável de segurança"
        width="600" />
   <br />
-  <sub>Carta de agradecimento da TP-Link Systems Inc. — Product Security Team (30/10/2026)</sub>
+  <sub>
+    Carta de agradecimento da TP-Link Systems Inc. —
+    Product Security Team (30/10/2026)
+  </sub>
 </p>
 
 ---
@@ -149,42 +395,42 @@
   </thead>
   <tbody>
 
-  <tr>
+   <tr>
       <td><strong>mdbtools</strong></td>
       <td>
         Heap buffer overflow (off-by-one) em <code>mdb-sql</code>
-        (<code>src/util/mdb-sql.c</code>), identificado por meio de
-        análise de segurança e AddressSanitizer.
+        (<code>src/util/mdb-sql.c</code>), identificado com
+        AddressSanitizer.
       </td>
       <td>
         Corrigido no upstream (branch <code>dev</code>, commit
-        <code>3d19ef5</code>); tratado pelo mantenedor como bugfix comum,
-        sem CVE; crédito na mensagem do commit
+        <code>3d19ef5</code>); tratado pelo mantenedor como bugfix
+        comum, sem CVE; crédito na mensagem do commit
         (GHSA-v65c-2xmr-6vh2) e nas notas do próximo lançamento.
       </td>
     </tr>
 
-  <tr>
+   <tr>
       <td><strong>TP-Link</strong></td>
       <td>
-        Divulgação responsável de feedback de segurança sobre produto
-        e serviço da empresa.
+        Divulgação responsável de feedback de segurança
+        sobre produto/serviço da empresa.
       </td>
       <td>
-        Carta de agradecimento recebida do Product Security Team (30/10/2026).
+        Carta de agradecimento recebida do Product Security Team
+        (30/10/2026).
       </td>
     </tr>
 
-  <tr>
+   <tr>
       <td><strong>Coinbase Developer Platform</strong></td>
       <td>
-        Pesquisa de segurança envolvendo controle de acesso e
-        isolamento entre projetos. Detalhes técnicos preservados
-        por confidencialidade.
+        Pesquisa de segurança envolvendo controle de acesso
+        entre projetos.
       </td>
       <td>
         HackerOne #3858295 — aprovado em revisão preliminar,
-        conforme registro informado.
+        conforme registro informado. Detalhes preservados.
       </td>
     </tr>
 
@@ -192,63 +438,56 @@
       <td><strong>NASA Launchpad (sandbox)</strong></td>
       <td>
         Pesquisa de segurança em ambiente sandbox.
-        Detalhes técnicos não divulgados.
       </td>
       <td>Submetido via Bugcrowd.</td>
     </tr>
 
-  <tr>
+   <tr>
       <td><strong>Google Gemini</strong></td>
       <td>
-        Pesquisa de segurança relacionada a comportamento de
-        sistemas de inteligência artificial.
-        Detalhes técnicos e payloads preservados.
+        Pesquisa de segurança relacionada a comportamento
+        e mecanismos de proteção de inteligência artificial.
       </td>
       <td>
-        Relatório técnico submetido via Google Bug Hunters.
+        Relatório técnico submetido via bughunters.google.com.
       </td>
     </tr>
 
    <tr>
       <td><strong>Grok (xAI)</strong></td>
       <td>
-        Pesquisa de AI Safety envolvendo avaliação de comportamento
-        e mecanismos de segurança.
-        Detalhes técnicos preservados.
+        Pesquisa de AI Safety e avaliação de mecanismos
+        de segurança.
       </td>
       <td>
-        Submetido ao 0DIN/Mozilla (0xC09B1204);
-        triagem informada como Médio/Alto.
+        Submetido ao 0DIN/Mozilla (0xC09B1204),
+        triado como Médio/Alto, conforme registro informado.
       </td>
     </tr>
 
-   <tr>
+  <tr>
       <td><strong>Origin Protocol (arm-oeth)</strong></td>
       <td>
         Pesquisa de segurança em protocolo DeFi.
-        Detalhes técnicos do achado preservados.
       </td>
       <td>
-        Confirmação informada por mantenedor; issue fechada como concluída.
+        Confirmado por mantenedor, issue fechada como concluída.
       </td>
     </tr>
 
-   <tr>
+  <tr>
       <td><strong>Chainlink Payment Abstraction V2</strong> (Code4rena)</td>
       <td>
-        Pesquisas de segurança em smart contracts e mecanismos
-        de execução e validação de operações.
-        Detalhes técnicos preservados.
+        Pesquisa de segurança em smart contracts.
       </td>
-      <td>Findings submetidos.</td>
+      <td>Findings HIGH submetidos.</td>
     </tr>
 
   <tr>
       <td><strong>Metric</strong> (Sherlock contest)</td>
       <td>
-        Pesquisa de segurança envolvendo validação de preços
-        e lógica de contratos inteligentes.
-        Detalhes técnicos preservados.
+        Pesquisa de segurança em contratos inteligentes
+        e validação de preços.
       </td>
       <td>Issue #286 submetida.</td>
     </tr>
@@ -266,7 +505,7 @@
       <td><strong>Protocol Buffers (Google)</strong></td>
       <td>
         Pesquisa de segurança envolvendo operações de leitura
-        e validação de dados em estruturas de memória.
+        e gerenciamento de memória.
       </td>
       <td>
         Fuzz test proposto (PR #27699); reporte enviado ao Google.
@@ -276,8 +515,8 @@
    <tr>
       <td><strong>Protocol Buffers (Google OSS VRP)</strong></td>
       <td>
-        Heap use-after-free no gerenciamento de iteradores
-        de maps (<code>map_container.cc</code>).
+        Heap use-after-free no iterador de maps
+        (<code>map_container.cc</code>).
       </td>
       <td>Correção mesclada no upstream.</td>
     </tr>
@@ -286,8 +525,7 @@
       <td><strong>cosmos/evm</strong></td>
       <td>
         Pesquisa de segurança relacionada ao gerenciamento
-        de estado e execução de operações.
-        Detalhes técnicos preservados.
+        de estado de execução.
       </td>
       <td>
         PR #1094 fechado — mantenedores não consideraram bug.
@@ -299,9 +537,9 @@
 
 <p>
   <sub>
-    Os registros de pesquisas privadas ou sujeitos a restrições de divulgação
-    são apresentados sem informações técnicas que possam comprometer
-    a confidencialidade dos programas.
+    Relatórios privados, informações de programas restritos,
+    IDs internos e detalhes técnicos não autorizados para divulgação
+    permanecem protegidos.
   </sub>
 </p>
 
@@ -441,8 +679,8 @@
     <a href="https://github.com/nasa/spacewasm/issues/209" target="_blank" rel="noopener noreferrer">
       issue #209
     </a>:
-    análise de cobertura de testes; aguardando resposta dos mantenedores
-    antes de propor PRs.
+    48 de 150 operações Wasm sem teste unitário dedicado;
+    aguardando resposta dos mantenedores antes de propor PRs.
   </li>
 
   <li>
@@ -450,9 +688,10 @@
     <a href="https://github.com/pypa/pip/issues/14432" target="_blank" rel="noopener noreferrer">
       issue #14432
     </a>:
-    discussão de melhoria relacionada ao comportamento de
-    <code>pip config edit</code> e compatibilidade com
-    <code>$EDITOR</code>, em discussão com os mantenedores.
+    <code>pip config edit</code> e discussão sobre expansão de
+    <code>$(...)</code> no caminho do arquivo de configuração
+    por usar <code>shell=True</code>; em discussão com os
+    mantenedores sobre uma alternativa compatível com <code>$EDITOR</code>.
   </li>
 
 </ul>
@@ -470,7 +709,7 @@
   </thead>
   <tbody>
 
-  <tr>
+   <tr>
       <td><strong>Segurança Web</strong></td>
       <td>
         <code>IDOR</code>
@@ -481,7 +720,7 @@
       </td>
     </tr>
 
-  <tr>
+   <tr>
       <td><strong>API Testing</strong></td>
       <td>
         <code>Authentication</code>
@@ -514,7 +753,7 @@
       </td>
     </tr>
 
-   <tr>
+  <tr>
       <td><strong>Kernel / Sistemas</strong></td>
       <td>
         <code>Linux kernel</code>
