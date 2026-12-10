@@ -182,12 +182,12 @@
     <tr>
       <td><strong>Deutsche Telekom — k8s-breakglass</strong></td>
       <td><strong>GHSA-hcc5-2wx7-r994</strong> — gravação de terminal marcada como completa após falha de transporte. Em versões até <code>0.3.0-rc.23</code>, uma falha de transporte podia interromper a saída sem marcar o fluxo como falho, comprometendo a integridade da auditoria da sessão.</td>
-      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href="https://github.com/advisories/GHSA-hcc5-2wx7-r994">Advisory</a></td>
+      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href="https://lnkd.in/ecGvWRxh">Advisory</a></td>
     </tr>
     <tr>
       <td><strong>Deutsche Telekom — k8s-breakglass</strong></td>
       <td><strong>GHSA-g5gr-h8x6-x97w</strong> — race condition na limpeza de leases do <code>DebugSession</code>. As preconditions de UID/resource-version não eram preservadas na chamada tipada de Delete do controller-runtime, permitindo que um lease sucessor fosse removido em uma condição de corrida.</td>
-      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href="https://github.com/advisories/GHSA-g5gr-h8x6-x97w">Advisory</a></td>
+      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href="https://lnkd.in/eZCP6w2y">Advisory</a></td>
     </tr>
     <tr>
       <td><strong>mdbtools</strong></td>
