@@ -14,7 +14,7 @@
 <h2>Sobre</h2>
 
 <p>
-  Nos últimos meses venho dedicando tempo à pesquisa de segurança, identificação e reporte de vulnerabilidades em programas públicos e privados — de aplicações web e APIs a smart contracts DeFi, além de contribuições em projetos open source, como OpenSSL, Protocol Buffers, libpcap e libavif, e participação em CTFs e VDPs.
+  Nos últimos meses venho dedicando tempo à pesquisa de segurança, identificação e reporte de vulnerabilidades em programas públicos e privados — de aplicações web e APIs a smart contracts DeFi, além de contribuições em projetos open source, como OpenSSL, Protocol Buffers, libpcap, libavif e Gpdf, e participação em CTFs e VDPs.
 </p>
 
 <p>
@@ -154,6 +154,11 @@
       <td><strong>Zoho Corporation</strong></td>
       <td>Recompensa oficial de US$ 50 pelo relatório ZVE-2026-18914, referente a uma falha de autorização entre sites em WordPress Multisite, corrigida na versão 1.8.2.9 do Zoho CRM Forms.</td>
     </tr>
+    <tr>
+      <td>30/12/2026</td>
+      <td><strong>Gpdf — Open Source</strong></td>
+      <td>Contribuição de segurança referente à identificação e correção de SSRF. PR #21 reproduzido e integrado pelo mantenedor, com correção publicada na versão 1.0.11.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -175,6 +180,21 @@
   </thead>
   <tbody>
     <tr>
+      <td><strong>Gpdf — Open Source</strong></td>
+      <td>
+        <strong>SSRF — CWE-918</strong>: a configuração padrão permitia a busca de recursos remotos durante a geração de PDFs. Com o carregamento remoto habilitado por padrão e sem hosts permitidos configurados, um documento HTML contendo uma referência a um endereço interno, como <code>http://127.0.0.1</code>, podia provocar uma requisição HTTP originada pelo servidor.
+        <br />
+        A reprodução foi realizada com um servidor HTTP local, que recebeu a requisição disparada pelo Gpdf. A correção desabilitou a busca remota por padrão, mantendo a possibilidade de habilitação explícita quando necessária.
+      </td>
+      <td>
+        <strong>Corrigida e integrada.</strong>
+        PR <a href="https://github.com/omaralalwi/Gpdf/pull/21">#21</a> reproduzido e integrado pelo mantenedor.
+        Correção publicada na versão <code>1.0.11</code>, com nota de atualização.
+        <br />
+        Sem CVE atribuída.
+      </td>
+    </tr>
+    <tr>
       <td><strong>Zoho CRM Forms</strong></td>
       <td><strong>ZVE-2026-18914</strong> — Cross-Tenant Field Manipulation por falha de autorização no caminho de operações em lote. Administradores de um site em WordPress Multisite podiam modificar campos de formulários pertencentes a outro site devido à ausência de verificações de propriedade em determinadas operações AJAX. CVSS 4.1 — Medium. Versão afetada: 1.8.2.8.</td>
       <td><strong>Corrigida e recompensada.</strong> Correção na versão 1.8.2.9. Recompensa oficial: US$ 50, concedida em 10/12/2026.</td>
@@ -182,12 +202,12 @@
     <tr>
       <td><strong>Deutsche Telekom — k8s-breakglass</strong></td>
       <td><strong>GHSA-hcc5-2wx7-r994</strong> — gravação de terminal marcada como completa após falha de transporte. Em versões até <code>0.3.0-rc.23</code>, uma falha de transporte podia interromper a saída sem marcar o fluxo como falho, comprometendo a integridade da auditoria da sessão.</td>
-      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href='https://github.com/telekom/k8s-breakglass/security/advisories/GHSA-hcc5-2wx7-r994'>Advisory</a></td>
+      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href="https://github.com/telekom/k8s-breakglass/security/advisories/GHSA-hcc5-2wx7-r994">Advisory</a></td>
     </tr>
     <tr>
       <td><strong>Deutsche Telekom — k8s-breakglass</strong></td>
       <td><strong>GHSA-g5gr-h8x6-x97w</strong> — race condition na limpeza de leases do <code>DebugSession</code>. As preconditions de UID/resource-version não eram preservadas na chamada tipada de Delete do controller-runtime, permitindo que um lease sucessor fosse removido em uma condição de corrida.</td>
-      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href='https://github.com/telekom/k8s-breakglass/security/advisories/GHSA-g5gr-h8x6-x97w'>Advisory</a></td>
+      <td><strong>Low</strong> — aceita, corrigida e publicada como GitHub Security Advisory. Corrigida na versão <code>0.3.0-rc.24</code>. <a href="https://github.com/telekom/k8s-breakglass/security/advisories/GHSA-g5gr-h8x6-x97w">Advisory</a></td>
     </tr>
     <tr>
       <td><strong>mdbtools</strong></td>
@@ -258,12 +278,18 @@
 </table>
 
 <p>
-  <em>Observação:</em> os dois advisories da Deutsche Telekom são registros externos publicados no GitHub Security Advisories e não estão incluídos nas 12 submissões contabilizadas pelo Bugcrowd. O relatório Zoho é uma submissão independente e também não integra a contagem do Bugcrowd. Relatórios privados, informações de programas restritos, IDs internos e detalhes técnicos não autorizados para divulgação permanecem protegidos.
+  <em>Observação:</em> os dois advisories da Deutsche Telekom são registros externos publicados no GitHub Security Advisories e não estão incluídos nas 12 submissões contabilizadas pelo Bugcrowd. O relatório Zoho é uma submissão independente e também não integra a contagem do Bugcrowd. O achado no Gpdf é uma contribuição open source independente, integrada ao projeto, e também não faz parte da contagem do Bugcrowd. Relatórios privados, informações de programas restritos, IDs internos e detalhes técnicos não autorizados para divulgação permanecem protegidos.
 </p>
 
 <h2>🛡️ Contribuições open source relevantes em segurança</h2>
 
 <ul>
+  <li>
+    <strong>omaralalwi/Gpdf</strong> —
+    <a href="https://github.com/omaralalwi/Gpdf/pull/21">PR #21</a>
+    (<strong>merged</strong>):
+    correção de SSRF (CWE-918) causada pela busca de recursos remotos habilitada por padrão durante a geração de PDFs. A reprodução demonstrou uma requisição HTTP originada pelo servidor para um endpoint local. A correção desabilitou o carregamento remoto por padrão, mantendo a possibilidade de habilitação explícita. Inclui teste de regressão <code>testRemoteFetchIsDisabledByDefault</code>. Commits <code>3b4c4e7</code> e <code>e43544e</code>. Correção publicada na versão <code>1.0.11</code>.
+  </li>
   <li>
     <strong>AOMediaCodec/libavif</strong> —
     <a href="https://github.com/AOMediaCodec/libavif/pull/3450">PR #3450</a>:
